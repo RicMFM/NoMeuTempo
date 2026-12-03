@@ -1,3 +1,7 @@
 <resources>
     <string name="app_name">NoMeuTempo</string>
+    <string name="password_hint">Password</string>
+    <string name="username_hint">Username</string>
+    <string name="entrar_login">Entrar</string>
+
 </resources>

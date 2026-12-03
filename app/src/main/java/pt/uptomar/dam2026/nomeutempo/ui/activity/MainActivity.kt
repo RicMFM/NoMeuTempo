@@ -1,4 +1,4 @@
-    package pt.uptomar.dam2026.nomeutempo
+package pt.uptomar.dam2026.nomeutempo.ui.activity
 
 import android.os.Bundle
 import androidx.activity.enableEdgeToEdge
