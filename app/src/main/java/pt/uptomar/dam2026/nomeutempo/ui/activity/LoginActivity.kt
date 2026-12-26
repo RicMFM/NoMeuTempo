@@ -37,6 +37,11 @@ class LoginActivity : AppCompatActivity() {
         btnLogin.setOnClickListener {
             fazerLogin()
         }
+
+        val btnVoltar: Button = findViewById(R.id.btnVoltar)
+        btnVoltar.setOnClickListener {
+            finish()
+        }
     }
 
     private fun fazerLogin() {
