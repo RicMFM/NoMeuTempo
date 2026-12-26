@@ -12,15 +12,19 @@ import pt.uptomar.dam2026.nomeutempo.retrofit.RetrofitInitializer
 import retrofit2.Call
 import retrofit2.Callback
 import retrofit2.Response
+import androidx.appcompat.app.AlertDialog
+import pt.uptomar.dam2026.nomeutempo.databinding.ActivityLoginBinding
 
 class LoginActivity : AppCompatActivity() {
 
     private lateinit var etUsername: EditText
     private lateinit var etPassword: EditText
+    private lateinit var binding: ActivityLoginBinding
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        setContentView(R.layout.activity_login)
+        binding = ActivityLoginBinding.inflate(layoutInflater)
+        setContentView(binding.root)
 
         etUsername = findViewById(R.id.etUsername)
         etPassword = findViewById(R.id.etPassword)
@@ -33,20 +37,27 @@ class LoginActivity : AppCompatActivity() {
             return
         }
 
-        val btnLogin: Button = findViewById(R.id.btnLogin)
-        btnLogin.setOnClickListener {
+        binding.btnLogin.setOnClickListener {
             fazerLogin()
         }
 
-        val btnVoltar: Button = findViewById(R.id.btnVoltar)
-        btnVoltar.setOnClickListener {
+        binding.btnVoltar.setOnClickListener {
             finish()
         }
+
+        binding.tvEsqueciPassword.setOnClickListener {
+            AlertDialog.Builder(this)
+                .setTitle(R.string.esqueci_password)
+                .setMessage(R.string.esqueci_password_mensagem)
+                .setPositiveButton("OK", null)
+                .show()
+        }
+
     }
 
     private fun fazerLogin() {
-        val username = etUsername.text.toString()
-        val password = etPassword.text.toString()
+        val username = binding.etUsername.text.toString()
+        val password = binding.etPassword.text.toString()
 
         if (username.isEmpty() || password.isEmpty()) {
             Toast.makeText(this, "Preenche username e password", Toast.LENGTH_SHORT).show()

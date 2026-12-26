@@ -4,5 +4,7 @@
     <string name="username_hint">Username</string>
     <string name="entrar_login">Entrar</string>
     <string name="voltar">Voltar</string>
+    <string name="esqueci_password">Esqueci-me da password</string>
+    <string name="esqueci_password_mensagem">Para recuperares o acesso à tua conta, contacta o suporte através do email suporte@nomeutempo.pt.</string>
 
 </resources>
