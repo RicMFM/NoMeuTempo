@@ -29,6 +29,8 @@
             android:windowSoftInputMode="adjustResize" />
         <activity android:name=".ui.activity.MainActivity" />
         <activity android:name=".ui.activity.SobreActivity" />
+        <activity android:name=".ui.activity.RegistoActivity" />
+
 
     </application>
 

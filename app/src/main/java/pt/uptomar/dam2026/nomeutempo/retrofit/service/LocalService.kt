@@ -15,6 +15,13 @@ interface LocalService {
         @Field("password") password: String?
     ): Call<Token>
 
+    @FormUrlEncoded
+    @POST("API/register.php")
+    fun registar(
+        @Field("username") username: String?,
+        @Field("password") password: String?
+    ): Call<Token>
+
     @GET("API/getLocais.php")
     fun listLocais(@Header("Authorization") token: String): Call<List<Local>>
 

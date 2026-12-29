@@ -6,7 +6,6 @@
     <string name="titulo_app_inicial">NoMeuTempo</string>
     <string name="iniciar_sessao">Iniciar Sessão</string>
     <string name="registar">Registar</string>
-    <string name="registo_em_desenvolvimento">Ecrã de registo ainda em desenvolvimento</string>
     <string name="voltar">Voltar</string>
     <string name="esqueci_password">Esqueci-me da password</string>
     <string name="esqueci_password_mensagem">Para recuperares o acesso à tua conta, contacta o suporte através do email suporte@nomeutempo.pt.</string>
@@ -18,6 +17,11 @@
     <string name="sobre_bibliotecas_lista">• Retrofit 2.3.0 + Gson Converter — API REST (square.github.io/retrofit)\n\n
 • AndroidX AppCompat, ConstraintLayout, Core KTX, Activity KTX — bibliotecas do Android Jetpack (developer.android.com/jetpack)\n\n
 • Material Components for Android — componentes de interface (material.io)</string>
+    <string name="titulo_registo">Criar conta</string>
+    <string name="confirmar_password_hint">Confirmar password</string>
+    <string name="passwords_nao_coincidem">As passwords não coincidem</string>
+    <string name="erro_generico_registo">Não foi possível criar a conta</string>
+
 
 
 </resources>

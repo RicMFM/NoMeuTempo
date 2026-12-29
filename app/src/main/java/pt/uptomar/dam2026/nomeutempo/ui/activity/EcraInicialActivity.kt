@@ -21,7 +21,7 @@ class EcraInicialActivity : AppCompatActivity() {
         }
 
         binding.btnRegistar.setOnClickListener {
-            Toast.makeText(this, R.string.registo_em_desenvolvimento, Toast.LENGTH_SHORT).show()
+            startActivity(Intent(this, RegistoActivity::class.java))
         }
 
         binding.btnSobre.setOnClickListener {

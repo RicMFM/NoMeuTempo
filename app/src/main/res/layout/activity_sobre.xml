@@ -2,11 +2,12 @@
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
-    android:layout_height="match_parent">
+    android:layout_height="match_parent"
+    android:fillViewport="true">
 
     <androidx.constraintlayout.widget.ConstraintLayout
         android:layout_width="match_parent"
-        android:layout_height="wrap_content"
+        android:layout_height="match_parent"
         android:padding="24dp">
 
         <ImageView
@@ -15,7 +16,10 @@
             android:layout_height="120dp"
             android:contentDescription="@string/sobre_autor"
             android:src="@mipmap/ic_launcher_round"
+            android:fontFamily="serif"
             app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toTopOf="@id/tvAutor"
+            app:layout_constraintVertical_chainStyle="packed"
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintEnd_toEndOf="parent" />
 
@@ -29,6 +33,7 @@
             android:textSize="16sp"
             android:fontFamily="serif"
             app:layout_constraintTop_toBottomOf="@id/ivFotoAutor"
+            app:layout_constraintBottom_toTopOf="@id/tvCurso"
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintEnd_toEndOf="parent" />
 
@@ -41,6 +46,7 @@
             android:text="@string/sobre_curso"
             android:fontFamily="serif"
             app:layout_constraintTop_toBottomOf="@id/tvAutor"
+            app:layout_constraintBottom_toTopOf="@id/tvAnoLetivo"
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintEnd_toEndOf="parent" />
 
@@ -53,6 +59,7 @@
             android:text="@string/sobre_ano_letivo"
             android:fontFamily="serif"
             app:layout_constraintTop_toBottomOf="@id/tvCurso"
+            app:layout_constraintBottom_toTopOf="@id/tvBibliotecasTitulo"
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintEnd_toEndOf="parent" />
 
@@ -65,6 +72,7 @@
             android:text="@string/sobre_bibliotecas_titulo"
             android:fontFamily="serif"
             app:layout_constraintTop_toBottomOf="@id/tvAnoLetivo"
+            app:layout_constraintBottom_toTopOf="@id/tvBibliotecasLista"
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintEnd_toEndOf="parent" />
 
@@ -76,6 +84,7 @@
             android:text="@string/sobre_bibliotecas_lista"
             android:fontFamily="serif"
             app:layout_constraintTop_toBottomOf="@id/tvBibliotecasTitulo"
+            app:layout_constraintBottom_toTopOf="@id/btnVoltarSobre"
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintEnd_toEndOf="parent" />
 
@@ -85,7 +94,9 @@
             android:layout_height="wrap_content"
             android:layout_marginTop="32dp"
             android:text="@string/voltar"
+            android:fontFamily="serif"
             app:layout_constraintTop_toBottomOf="@id/tvBibliotecasLista"
+            app:layout_constraintBottom_toBottomOf="parent"
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintEnd_toEndOf="parent" />
 
