@@ -3,8 +3,21 @@
     <string name="password_hint">Password</string>
     <string name="username_hint">Username</string>
     <string name="entrar_login">Entrar</string>
+    <string name="titulo_app_inicial">NoMeuTempo</string>
+    <string name="iniciar_sessao">Iniciar Sessão</string>
+    <string name="registar">Registar</string>
+    <string name="registo_em_desenvolvimento">Ecrã de registo ainda em desenvolvimento</string>
     <string name="voltar">Voltar</string>
     <string name="esqueci_password">Esqueci-me da password</string>
     <string name="esqueci_password_mensagem">Para recuperares o acesso à tua conta, contacta o suporte através do email suporte@nomeutempo.pt.</string>
+    <string name="sobre_titulo">Sobre</string>
+    <string name="sobre_curso">Desenvolvimento de Aplicações Móveis (DAM) — ESTT, Instituto Politécnico de Tomar</string>
+    <string name="sobre_ano_letivo">Ano letivo: 2025/2026</string>
+    <string name="sobre_autor">Nº 23306 — Ricardo Miguel Farinha Marques</string>
+    <string name="sobre_bibliotecas_titulo">Bibliotecas e frameworks utilizados</string>
+    <string name="sobre_bibliotecas_lista">• Retrofit 2.3.0 + Gson Converter — API REST (square.github.io/retrofit)\n\n
+• AndroidX AppCompat, ConstraintLayout, Core KTX, Activity KTX — bibliotecas do Android Jetpack (developer.android.com/jetpack)\n\n
+• Material Components for Android — componentes de interface (material.io)</string>
+
 
 </resources>

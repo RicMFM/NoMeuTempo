@@ -17,17 +17,19 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.NoMeuTempo">
         <activity
-            android:name=".ui.activity.LoginActivity"
-            android:exported="true"
-            android:windowSoftInputMode="adjustResize">
+            android:name=".ui.activity.EcraInicialActivity"
+            android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
-
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
-
         </activity>
+        <activity
+            android:name=".ui.activity.LoginActivity"
+            android:windowSoftInputMode="adjustResize" />
         <activity android:name=".ui.activity.MainActivity" />
+        <activity android:name=".ui.activity.SobreActivity" />
+
     </application>
 
 </manifest>
